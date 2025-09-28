@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Todo App with Due Date</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="todo-container">
+    <h2>📌 Todo App with Due Date</h2>
+    <form id="todo-form">
+      <input type="text" class="todo-input" id="todo-input" placeholder="Enter a task" required>
+      <input type="date" class="todo-input" id="due-date-input">
+      <button class="todo-button" type="submit">Add Task</button>
+      <p id="date-error" class="error-msg"></p>
+    </form>
+
+    <div class="controls">
+      <button id="undo-btn" disabled>↩ Undo</button>
+      <button id="redo-btn" disabled>↪ Redo</button>
+    </div>
+
+    <ul id="todo-list"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
